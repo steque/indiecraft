@@ -1,0 +1,18 @@
+{
+  "number": 8,
+  "slug": "case-studies",
+  "name": "真实案例",
+  "en": "Case Studies",
+  "nav": "案例研究",
+  "tagline": "看清路径，也看清代价。",
+  "description": "基于公开资料、创始人访谈与可查证信息，拆解独立创造者的产品、商业模式、关键选择与失败风险。不神化个案，不编造数据，关注可迁移的方法与边界。",
+  "topics": [
+    "独立开发者",
+    "一人公司",
+    "Micro-SaaS",
+    "失败复盘",
+    "商业模式"
+  ],
+  "art": "business-model-canvas",
+  "featured": []
+}

@@ -1,0 +1,18 @@
+{
+  "number": 3,
+  "slug": "indie-development",
+  "name": "独立开发",
+  "en": "Indie Development",
+  "nav": "独立开发",
+  "tagline": "用最小的成本，把东西做出来。",
+  "description": "写给会写代码与不会写代码的创造者。从 Indie Hacking、MVP、Micro-SaaS 到 AI 编程与技术栈选择，重点是做出能被使用、能持续维护的产品。",
+  "topics": [
+    "Indie Hacking",
+    "MVP",
+    "Micro-SaaS",
+    "AI 编程",
+    "技术栈"
+  ],
+  "art": "mvp-development-flow",
+  "featured": []
+}

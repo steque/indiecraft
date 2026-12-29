@@ -1,0 +1,18 @@
+{
+  "number": 9,
+  "slug": "tools-resources",
+  "name": "工具与资源",
+  "en": "Tools & Resources",
+  "nav": "工具资源",
+  "tagline": "顺手的工具，让创造更轻盈。",
+  "description": "按场景整理独立创造者真正会用到的工具：AI 编程、设计、托管、支付、邮件、自动化、SEO 与社区。说明用途、边界与替代方案，价格与地区可用性需要自行核实。",
+  "topics": [
+    "工具清单",
+    "AI 工具",
+    "无代码",
+    "收款",
+    "社区"
+  ],
+  "art": "creator-capability-model",
+  "featured": []
+}

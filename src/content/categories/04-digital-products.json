@@ -1,0 +1,18 @@
+{
+  "number": 4,
+  "slug": "digital-products",
+  "name": "数字产品",
+  "en": "Digital Products",
+  "nav": "数字产品",
+  "tagline": "把你的知识，封装成可交付的价值。",
+  "description": "电子书、模板、课程、工具与会员内容：了解数字产品的形态、制作、定价、销售页面与长期经营方式，不夸大被动收入，先把第一笔真实收入做出来。",
+  "topics": [
+    "电子书",
+    "模板",
+    "在线课程",
+    "定价",
+    "销售页面"
+  ],
+  "art": "digital-product-revenue",
+  "featured": []
+}

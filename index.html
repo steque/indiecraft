@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IndieCraft — 独立创造者与一人商业指南</title>
+    <meta name="description" content="IndieCraft 是写给独立创造者与一人公司经营者的中文指南：9 大栏目、51 篇原创长文、12 本书单与 7 个交互工具，帮你从发现需求、打造产品到持续经营，一步步建立自己的小生意。" />
+    <meta name="theme-color" content="#F8F8F5" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="IndieCraft 文章订阅" href="%BASE_URL%rss.xml" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('indiecraft:theme');
+          var theme = stored === 'dark' || stored === 'light' ? stored : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+    <!--app-head-->
+    <!--app-scripts-->
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-static-skip>跳到主要内容</a>
+    <div id="app"><!--app-outlet--></div>
+
+    <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title">
+      <div class="search-dialog-inner">
+        <h2 class="sr-only" id="search-dialog-title">全站搜索</h2>
+        <div class="search-dialog-head">
+          <div class="search-field search-field-lg">
+            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input id="search-dialog-input" type="search" placeholder="搜索文章、工具、书单或栏目…" autocomplete="off" spellcheck="false" aria-label="搜索全站" />
+            <button type="button" class="search-clear" id="search-dialog-clear" hidden aria-label="清空搜索">清空</button>
+          </div>
+          <button type="button" class="icon-btn" data-action="close-search" aria-label="关闭搜索">
+            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div class="search-dialog-body" id="search-dialog-results">
+          <div class="search-hint">
+            <p>输入关键词，搜索全站文章、实用工具、书单与栏目。</p>
+            <div class="search-suggest">
+              <button type="button" data-search-suggest="定价">定价</button>
+              <button type="button" data-search-suggest="MVP">MVP</button>
+              <button type="button" data-search-suggest="验证">验证</button>
+              <button type="button" data-search-suggest="现金流">现金流</button>
+              <button type="button" data-search-suggest="Newsletter">Newsletter</button>
+            </div>
+          </div>
+        </div>
+        <div class="search-dialog-foot">
+          <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+          <span><kbd>Enter</kbd> 打开</span>
+          <span><kbd>Esc</kbd> 关闭</span>
+          <span><kbd>/</kbd> 或 <kbd>Ctrl</kbd>+<kbd>K</kbd> 快速打开</span>
+        </div>
+      </div>
+    </dialog>
+
+    <noscript>
+      <div class="noscript-banner">当前浏览器未启用 JavaScript：文章、栏目、书单与工具页面仍可阅读，但搜索、筛选、收藏与交互工具的计算功能不可用。</div>
+    </noscript>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

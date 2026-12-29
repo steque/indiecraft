@@ -1,0 +1,22 @@
+{
+  "name": "indiecraft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "IndieCraft — 独立创造者与一人商业指南",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/content.mjs && vite",
+    "content": "node scripts/content.mjs",
+    "build": "node scripts/content.mjs && vite build && node scripts/prerender.mjs",
+    "preview": "vite preview --port 4180 --strictPort",
+    "check": "node scripts/check.mjs",
+    "assets": "node scripts/generate-assets.mjs",
+    "assets:webp": "node scripts/render-webp.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "marked": "^18.4.5",
+    "vite": "^8.4.6"
+  }
+}

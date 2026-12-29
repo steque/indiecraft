@@ -1,0 +1,18 @@
+{
+  "number": 2,
+  "slug": "business-ideas",
+  "name": "发现商业机会",
+  "en": "Business Ideas",
+  "nav": "商业机会",
+  "tagline": "好机会，藏在具体的问题里。",
+  "description": "不追逐空洞的风口，而是学习从日常麻烦里识别真实需求，用访谈、预售和最小测试，在投入大量时间之前判断一个想法是否值得做。",
+  "topics": [
+    "需求发现",
+    "细分市场",
+    "用户访谈",
+    "需求验证",
+    "市场调研"
+  ],
+  "art": "demand-validation-flow",
+  "featured": []
+}

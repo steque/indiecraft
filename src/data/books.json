@@ -1,0 +1,194 @@
+[
+  {
+    "id": "the-minimalist-entrepreneur",
+    "title": "极简创业者",
+    "original": "The Minimalist Entrepreneur",
+    "author": "Sahil Lavingia",
+    "year": 2021,
+    "group": "从零开始",
+    "tagline": "先卖，再做；从社区开始。",
+    "description": "Gumroad 创始人写给普通人的创业入门：不需要融资、不需要豪华团队，从你已经参与的社区里发现真实问题，先用手工方式交付，再逐步产品化。",
+    "takeaways": [
+      "先找到你归属的社区，再谈产品想法",
+      "先卖再建，用最小成本验证是否有人愿意付费",
+      "把利润与自由放在规模与估值之前"
+    ],
+    "tags": ["创业入门", "社区", "从零到一"]
+  },
+  {
+    "id": "company-of-one",
+    "title": "一人公司",
+    "original": "Company of One",
+    "author": "Paul Jarvis",
+    "year": 2019,
+    "group": "心态与定位",
+    "tagline": "保持小，是一种有意识的选择。",
+    "description": "Paul Jarvis 重新审视「增长是唯一答案」的默认假设，讨论为什么更有韧性、更自由的小生意，可能比盲目扩张更适合很多人。",
+    "takeaways": [
+      "质疑持续增长是否真的是你的目标",
+      "用更少但更好的工作服务合适的客户",
+      "用储备、技能与多元收入建立抗风险的韧性"
+    ],
+    "tags": ["一人公司", "小而美", "心态"]
+  },
+  {
+    "id": "start-small-stay-small",
+    "title": "Start Small, Stay Small",
+    "original": "Start Small, Stay Small",
+    "author": "Rob Walling",
+    "year": 2010,
+    "group": "产品与经营",
+    "tagline": "开发者打造微型 SaaS 的经典手册。",
+    "description": "MicroConf 与 TinySeed 创始人 Rob Walling 的早期代表作，面向想利用业余时间做产品的开发者：选利基市场、验证需求、定价与启动营销。",
+    "takeaways": [
+      "先选一个足够具体的利基市场，再设计产品",
+      "产品只是三分之一，营销与定价同样需要设计",
+      "用阶梯式路径管理风险，而不是一次押上全部"
+    ],
+    "tags": ["Micro-SaaS", "定价", "营销"]
+  },
+  {
+    "id": "the-mom-test",
+    "title": "妈妈测试",
+    "original": "The Mom Test",
+    "author": "Rob Fitzpatrick",
+    "year": 2013,
+    "group": "产品与验证",
+    "tagline": "如何问对问题，得到真实反馈。",
+    "description": "一本薄而实用的用户访谈指南。它教你避开「你觉得这个想法怎么样」这类只会得到客套话的问题，转而挖掘对方真实发生过的行为。",
+    "takeaways": [
+      "别问「你会买吗」，去问过去实际发生了什么",
+      "少谈自己的想法，多倾听对方的问题与代价",
+      "把承诺与行动当作证据，而不是把赞美当证据"
+    ],
+    "tags": ["用户访谈", "需求验证", "精益"]
+  },
+  {
+    "id": "the-personal-mba",
+    "title": "个人 MBA",
+    "original": "The Personal MBA",
+    "author": "Josh Kaufman",
+    "year": 2010,
+    "group": "商业基础",
+    "tagline": "不读商学院，也能理解商业的底层概念。",
+    "description": "把商业的核心概念浓缩成一本可随时翻阅的手册：价值创造、营销、财务管理、心智模型与决策方式，适合作为长期查阅的商业词典。",
+    "takeaways": [
+      "商业的底层是创造价值、传递价值与获取价值",
+      "掌握核心心智模型，比记住流行术语更有用",
+      "做决定前先问：这件事是否值得做、是否值得现在做"
+    ],
+    "tags": ["商业基础", "心智模型"]
+  },
+  {
+    "id": "the-lean-startup",
+    "title": "精益创业",
+    "original": "The Lean Startup",
+    "author": "Eric Ries",
+    "year": 2011,
+    "group": "产品与验证",
+    "tagline": "用最小可行产品与验证性学习降低风险。",
+    "description": "精益创业的代表作，提出「构建—测量—学习」循环。它提醒我们：创业不是执行一个完美计划，而是在不确定中持续做可验证的实验。",
+    "takeaways": [
+      "用最小可行产品快速检验关键假设",
+      "衡量能反映真实价值的指标，而不是虚荣指标",
+      "基于证据选择坚持或转型"
+    ],
+    "tags": ["MVP", "验证", "精益"]
+  },
+  {
+    "id": "zero-to-sold",
+    "title": "Zero to Sold",
+    "original": "Zero to Sold",
+    "author": "Arvid Kahl",
+    "year": 2020,
+    "group": "产品与经营",
+    "tagline": "从零到出售，经营可持续 SaaS 的完整地图。",
+    "description": "Arvid Kahl 结合自己经营 FeedbackPanda 并成功退出的经历，系统梳理从发现利基、构建产品、获取客户到最终退出的各个阶段与真实代价。",
+    "takeaways": [
+      "从你熟悉的利基与真实问题出发，而不是追逐风口",
+      "Bootstrapping 意味着用收入约束支出，保持控制权",
+      "提前理解交接、审计与退出的准备工作"
+    ],
+    "tags": ["SaaS", "退出", "Bootstrapping"]
+  },
+  {
+    "id": "the-embedded-entrepreneur",
+    "title": "嵌入型创业者",
+    "original": "The Embedded Entrepreneur",
+    "author": "Arvid Kahl",
+    "year": 2021,
+    "group": "从零开始",
+    "tagline": "先嵌入一个社区，再开始一门生意。",
+    "description": "在写一行代码之前，先成为一个社区的可靠成员。书中给出如何选择社区、通过持续贡献发现机会，并把社区洞察转化为产品的方法。",
+    "takeaways": [
+      "从已经聚集在一起的人群中发现机会",
+      "先做贡献者，再做创业者，用信任换取洞察",
+      "把社区访谈与公开构建变成持续的需求雷达"
+    ],
+    "tags": ["社区", "机会发现", "受众"]
+  },
+  {
+    "id": "rework",
+    "title": "重来",
+    "original": "Rework",
+    "author": "Jason Fried & David Heinemeier Hansson",
+    "year": 2010,
+    "group": "心态与定位",
+    "tagline": "对工作、创业与经营的反常识宣言。",
+    "description": "37signals 两位创始人的随笔式宣言：小团队可以做出伟大的产品，工作方式可以被重新设计，而融资、加班与宏大计划并非成功的必要条件。",
+    "takeaways": [
+      "小团队与长期的专注可以胜过庞大组织",
+      "从第一天起就收费，保持精简与独立",
+      "用产品与真实口碑说话，而不是沉迷于竞争叙事"
+    ],
+    "tags": ["小团队", "经营", "反常识"]
+  },
+  {
+    "id": "the-100-startup",
+    "title": "100 美元创业",
+    "original": "The 100 Startup",
+    "author": "Chris Guillebeau",
+    "year": 2012,
+    "group": "从零开始",
+    "tagline": "用很小的成本，开始一门能养活自己的小生意。",
+    "description": "通过大量普通人的小生意案例，说明如何用极低的启动成本，把技能、兴趣与别人的需求连接起来，做一门能带来收入与自由的小生意。",
+    "takeaways": [
+      "在技能、热情与市场需求的交集处找方向",
+      "先卖出第一份，再考虑扩张与系统化",
+      "小生意的关键是现金流与可持续，而非规模"
+    ],
+    "tags": ["小微企业", "冷启动", "自由职业"]
+  },
+  {
+    "id": "show-your-work",
+    "title": "Show Your Work!",
+    "original": "Show Your Work!",
+    "author": "Austin Kleon",
+    "year": 2014,
+    "group": "内容与品牌",
+    "tagline": "让创造过程可见，让同好找到你。",
+    "description": "一本轻巧的创作与分享指南：不必等到成为专家再开始分享，把正在学习、正在制作的过程公开出来，就能吸引志同道合的人并积累机会。",
+    "takeaways": [
+      "分享过程，而不只是等待完美的成果",
+      "每天分享一点点，让作品与思考被看见",
+      "保持学习者心态，做有才华的普通人而不是天才"
+    ],
+    "tags": ["个人品牌", "内容创作", "分享"]
+  },
+  {
+    "id": "the-saas-playbook",
+    "title": "The SaaS Playbook",
+    "original": "The SaaS Playbook",
+    "author": "Rob Walling",
+    "year": 2023,
+    "group": "产品与经营",
+    "tagline": "不依赖风投，打造高增长 SaaS 的现代战术。",
+    "description": "Rob Walling 在 MicroConf 与 TinySeed 的多年观察基础上，总结面向自筹资金创业者的现代 SaaS 战术，涵盖验证、定价、留存与团队建设。",
+    "takeaways": [
+      "在建设之前先验证，在扩张之前先找到可重复的增长",
+      "定价、留存与分发要和产品设计一起考虑",
+      "用阶梯式策略与适当的长期目标管理风险"
+    ],
+    "tags": ["SaaS", "增长", "战术"]
+  }
+]

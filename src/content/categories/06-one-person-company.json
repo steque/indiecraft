@@ -1,0 +1,18 @@
+{
+  "number": 6,
+  "slug": "one-person-company",
+  "name": "一人公司",
+  "en": "One-Person Company",
+  "nav": "一人公司",
+  "tagline": "小，是一种主动的设计。",
+  "description": "一个人如何设计商业模式、管理现金流、借助 AI 与自动化、处理支持与交付，并在不耗尽自己的前提下，把生意做得久一点。",
+  "topics": [
+    "一人公司",
+    "现金流",
+    "自动化",
+    "运营系统",
+    "可持续"
+  ],
+  "art": "one-person-ops",
+  "featured": []
+}
